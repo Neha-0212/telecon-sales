@@ -62,15 +62,12 @@ python churn_pipeline.py
 # Excel dashboard
 python build_excel.py
 
-# PowerPoint deck
-node build_pptx.js
 ```
 
 ## Dependencies
 
 ```
 Python: pandas, numpy, scikit-learn, openpyxl
-Node:   pptxgenjs
 ```
 
 ## Resume Bullets
